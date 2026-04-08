@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Démonstration Typographies HIERA</title>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:wght@400&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Manrope', sans-serif;
+            background: #ffffff;
+            color: #1a1a1a;
+            line-height: 1.7;
+            padding: 3rem 2rem;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        h1 {
+            font-family: 'DM Serif Display', serif;
+            font-size: 3rem;
+            font-weight: 400;
+            margin-bottom: 1rem;
+            text-align: center;
+        }
+
+        .intro {
+            text-align: center;
+            color: #666666;
+            margin-bottom: 3rem;
+            font-size: 1.1rem;
+        }
+
+        .section {
+            margin-bottom: 4rem;
+            padding: 2rem;
+            background: #fafafa;
+            border: 1px solid #eeeeee;
+        }
+
+        .section h2 {
+            font-family: 'DM Serif Display', serif;
+            font-size: 2rem;
+            font-weight: 400;
+            margin-bottom: 1.5rem;
+            color: #1a1a1a;
+        }
+
+        .typography-demo {
+            background: #ffffff;
+            padding: 1.5rem;
+            margin-bottom: 1rem;
+            border: 1px solid #eeeeee;
+        }
+
+        .typography-demo h3 {
+            font-family: 'DM Serif Display', serif;
+            font-size: 1.3rem;
+            font-weight: 400;
+            margin-bottom: 0.5rem;
+        }
+
+        .typography-demo .meta {
+            font-size: 0.85rem;
+            color: #999999;
+            margin-bottom: 1rem;
+        }
+
+        .typography-demo p {
+            color: #666666;
+            line-height: 1.8;
+            margin-bottom: 1rem;
+        }
+
+        .sample-text {
+            font-size: 1.1rem;
+            color: #1a1a1a;
+            font-weight: 400;
+            margin-bottom: 0.5rem;
+        }
+
+        .title-sample {
+            font-family: 'DM Serif Display', serif;
+            font-weight: 400;
+            font-size: 2.5rem;
+            color: #1a1a1a;
+            margin: 2rem 0 1rem;
+            line-height: 1.2;
+        }
+
+        .body-sample {
+            font-family: 'Manrope', sans-serif;
+            font-weight: 400;
+            font-size: 1rem;
+            color: #666666;
+            line-height: 1.8;
+            margin-bottom: 1rem;
+        }
+
+        .comparison {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 2rem;
+            margin: 2rem 0;
+        }
+
+        .comparison-item {
+            padding: 1.5rem;
+            background: #ffffff;
+            border: 1px solid #eeeeee;
+        }
+
+        .comparison-item h4 {
+            font-family: 'DM Serif Display', serif;
+            font-size: 1.2rem;
+            font-weight: 400;
+            margin-bottom: 1rem;
+            color: #1a1a1a;
+        }
+
+        .comparison-item .label {
+            font-size: 0.8rem;
+            color: #999999;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            margin-bottom: 0.5rem;
+        }
+
+        .font-sizes {
+            margin: 2rem 0;
+        }
+
+        .font-size-item {
+            margin-bottom: 1.5rem;
+            padding: 1rem;
+            background: #ffffff;
+            border-left: 3px solid #1a1a1a;
+        }
+
+        .font-size-label {
+            font-size: 0.8rem;
+            color: #999999;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            margin-bottom: 0.5rem;
+        }
+
+        .font-size-example {
+            font-family: 'DM Serif Display', serif;
+            font-weight: 400;
+            color: #1a1a1a;
+            margin-bottom: 0.5rem;
+        }
+
+        .color-palette {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 1.5rem;
+            margin: 2rem 0;
+        }
+
+        .color-item {
+            border: 1px solid #eeeeee;
+            overflow: hidden;
+        }
+
+        .color-swatch {
+            height: 100px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #ffffff;
+            font-weight: 600;
+            font-size: 0.9rem;
+        }
+
+        .color-info {
+            padding: 1rem;
+            background: #fafafa;
+        }
+
+        .color-info .name {
+            font-weight: 600;
+            margin-bottom: 0.25rem;
+        }
+
+        .color-info .code {
+            font-family: monospace;
+            font-size: 0.85rem;
+            color: #999999;
+        }
+
+        .cta {
+            text-align: center;
+            margin-top: 3rem;
+            padding: 2rem;
+            background: #1a1a1a;
+            color: #ffffff;
+        }
+
+        .cta h3 {
+            font-family: 'DM Serif Display', serif;
+            font-size: 1.8rem;
+            font-weight: 400;
+            margin-bottom: 1rem;
+        }
+
+        .cta a {
+            display: inline-block;
+            padding: 1rem 2rem;
+            background: #ffffff;
+            color: #1a1a1a;
+            text-decoration: none;
+            font-weight: 600;
+            margin-top: 1rem;
+            transition: all 0.3s ease;
+        }
+
+        .cta a:hover {
+            background: transparent;
+            color: #ffffff;
+            border: 2px solid #ffffff;
+        }
+
+        @media (max-width: 768px) {
+            .comparison {
+                grid-template-columns: 1fr;
+            }
+
+            .title-sample {
+                font-size: 1.8rem;
+            }
+
+            h1 {
+                font-size: 2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Typographies HIERA</h1>
+        <p class="intro">Démonstration des nouvelles polices : <strong>DM Serif Display</strong> (titres) + <strong>Manrope</strong> (texte)</p>
+
+        <!-- SECTION 1: POLICE TITRES -->
+        <section class="section">
+            <h2>Police des titres : DM Serif Display</h2>
+            
+            <div class="typography-demo">
+                <h3>Caractéristiques</h3>
+                <p>DM Serif Display est une police serif élégante avec des courbes rondes et un caractère intellectuel. Elle est moins rigide que Playfair et parfaite pour un design moderne et minimaliste.</p>
+                <ul style="margin-left: 1.5rem; color: #666666;">
+                    <li>Courbes élégantes et rondes</li>
+                    <li>Caractère intellectuel et contemporain</li>
+                    <li>Non-rigide, très fluide</li>
+                    <li>Poids: 400 (regular) uniquement</li>
+                </ul>
+            </div>
+
+            <h3 class="font-size-label">Exemples de tailles</h3>
+            <div class="font-sizes">
+                <div class="font-size-item">
+                    <div class="font-size-label">h1 — 4.5rem</div>
+                    <div class="font-size-example" style="font-size: 4.5rem; line-height: 1.1;">HIERA</div>
+                </div>
+                <div class="font-size-item">
+                    <div class="font-size-label">h2 — 2.5rem</div>
+                    <div class="font-size-example" style="font-size: 2.5rem;">Ce que nous analysons</div>
+                </div>
+                <div class="font-size-item">
+                    <div class="font-size-label">h3 — 1.5rem</div>
+                    <div class="font-size-example" style="font-size: 1.5rem;">Hiérarchie numérique</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 2: POLICE TEXTE -->
+        <section class="section">
+            <h2>Police du texte : Manrope</h2>
+            
+            <div class="typography-demo">
+                <h3>Caractéristiques</h3>
+                <p>Manrope est une sans-serif moderne avec des courbes douces et une excellente lisibilité. Elle donne une sensation contemporaine et humaine, idéale pour les contenus longs.</p>
+                <ul style="margin-left: 1.5rem; color: #666666;">
+                    <li>Sans-serif ronde et moderne</li>
+                    <li>Courbes très douces</li>
+                    <li>Excellente lisibilité à tous les tailles</li>
+                    <li>Poids: 400, 500, 600, 700</li>
+                    <li>Interligne large (1.7) pour fluidité</li>
+                </ul>
+            </div>
+
+            <h3 class="font-size-label">Exemple de texte</h3>
+            <div class="typography-demo">
+                <p class="body-sample" style="font-weight: 400;">
+                    La perception publique n'est pas aléatoire. Elle est hiérarchisée. Ce qui apparaît en premier structure 80% de la crédibilité. HIERA transforme votre visibilité numérique en avantage stratégique par une architecture rigoureuse et pensée.
+                </p>
+                <p class="body-sample" style="font-weight: 500;">
+                    Texte avec poids 500 : en gras moyen pour les accents et labels.
+                </p>
+                <p class="body-sample" style="font-weight: 600;">
+                    Texte avec poids 600 : pour les textes importants et les CTA.
+                </p>
+            </div>
+        </section>
+
+        <!-- SECTION 3: COMBINAISON -->
+        <section class="section">
+            <h2>Combinaison harmonieuse</h2>
+            
+            <div class="typography-demo">
+                <p class="title-sample">La hiérarchie numérique en 2024</p>
+                <p class="body-sample">
+                    Découvrez comment la structuration numérique influence les décisions des investisseurs en phase de levée de fonds. Ce n'est pas la quantité de visibilité qui compte, mais comment elle est organisée et présentée.
+                </p>
+                <p class="body-sample">
+                    En 2024, avec l'IA et les algorithmes qui surfacent d'abord ce qui est le plus pertinent et le mieux structuré, cette hiérarchie est plus critique que jamais. Une architecture bien pensée signifie que vos informations stratégiques apparaissent en premier.
+                </p>
+            </div>
+        </section>
+
+        <!-- SECTION 4: PALETTE DE COULEURS -->
+        <section class="section">
+            <h2>Palette de couleurs HIERA</h2>
+            
+            <div class="color-palette">
+                <div class="color-item">
+                    <div class="color-swatch" style="background: #ffffff; color: #1a1a1a; border: 1px solid #1a1a1a;">Fond</div>
+                    <div class="color-info">
+                        <div class="name">Fond principal</div>
+                        <div class="code">#ffffff</div>
+                    </div>
+                </div>
+                <div class="color-item">
+                    <div class="color-swatch" style="background: #1a1a1a;">Texte</div>
+                    <div class="color-info">
+                        <div class="name">Texte principal</div>
+                        <div class="code">#1a1a1a</div>
+                    </div>
+                </div>
+                <div class="color-item">
+                    <div class="color-swatch" style="background: #666666;">Secondaire</div>
+                    <div class="color-info">
+                        <div class="name">Texte secondaire</div>
+                        <div class="code">#666666</div>
+                    </div>
+                </div>
+                <div class="color-item">
+                    <div class="color-swatch" style="background: #fafafa; color: #1a1a1a; border: 1px solid #eeeeee;">Sections</div>
+                    <div class="color-info">
+                        <div class="name">Fond sections</div>
+                        <div class="code">#fafafa</div>
+                    </div>
+                </div>
+                <div class="color-item">
+                    <div class="color-swatch" style="background: #eeeeee; color: #1a1a1a;">Bordures</div>
+                    <div class="color-info">
+                        <div class="name">Bordures</div>
+                        <div class="code">#eeeeee</div>
+                    </div>
+                </div>
+                <div class="color-item">
+                    <div class="color-swatch" style="background: #0a0a0a;">Footer</div>
+                    <div class="color-info">
+                        <div class="name">Footer</div>
+                        <div class="code">#0a0a0a</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 5: UTILISATION -->
+        <section class="section">
+            <h2>Règles d'utilisation</h2>
+            
+            <div class="typography-demo">
+                <h3>✓ À faire</h3>
+                <ul style="margin-left: 1.5rem; color: #666666;">
+                    <li><strong>Titres:</strong> DM Serif Display weight 400, aligné gauche ou centré</li>
+                    <li><strong>Texte:</strong> Manrope weight 400, interligne 1.7 minimum</li>
+                    <li><strong>Accents:</strong> Manrope weight 600 pour les labels et CTA</li>
+                    <li><strong>Espacements:</strong> Aéré, respiration, jamais serré</li>
+                </ul>
+            </div>
+
+            <div class="typography-demo">
+                <h3>✗ À ne pas faire</h3>
+                <ul style="margin-left: 1.5rem; color: #666666;">
+                    <li>Mélanger les polices serif/sans-serif (sauf titres vs texte)</li>
+                    <li>Utiliser des poids autres que ceux définis</li>
+                    <li>Réduire l'interligne pour "gagner de la place"</li>
+                    <li>Augmenter le contraste au-delà du noir/blanc défini</li>
+                </ul>
+            </div>
+        </section>
+
+        <div class="cta">
+            <h3>Prêt à explorer HIERA ?</h3>
+            <p>Découvrez le site complet avec ces typographies en action.</p>
+            <a href="index.html">Retour à l'accueil</a>
+        </div>
+    </div>
+</body>
+</html>

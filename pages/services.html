@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Services - HIERA</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <style>
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin: 2rem 0;
+        }
+
+        .service-card {
+            background: #fafafa;
+            padding: 2.5rem;
+            border: 1px solid #eeeeee;
+            transition: all 0.3s ease;
+        }
+
+        .service-card:hover {
+            border-color: #1a1a1a;
+            box-shadow: 0 8px 20px rgba(26, 26, 26, 0.1);
+        }
+
+        .service-card h3 {
+            font-family: 'DM Serif Display', serif;
+            font-size: 1.5rem;
+            font-weight: 400;
+            margin-bottom: 1rem;
+            color: #1a1a1a;
+        }
+
+        .service-card p {
+            font-size: 0.95rem;
+            color: #666666;
+            margin-bottom: 1rem;
+            line-height: 1.6;
+        }
+
+        .service-features {
+            list-style: none;
+            margin: 1.5rem 0;
+            font-size: 0.9rem;
+        }
+
+        .service-features li {
+            color: #666666;
+            padding: 0.5rem 0;
+            padding-left: 1.5rem;
+            position: relative;
+        }
+
+        .service-features li:before {
+            content: "✓";
+            position: absolute;
+            left: 0;
+            color: #1a1a1a;
+            font-weight: bold;
+        }
+
+        .service-price {
+            font-family: 'Cormorant', serif;
+            font-size: 1.5rem;
+            font-weight: 700;
+            margin: 1.5rem 0;
+            color: #1a1a1a;
+        }
+
+        .timeline {
+            margin: 2rem 0;
+            padding: 2rem;
+            background: #fafafa;
+            border-left: 3px solid #1a1a1a;
+        }
+
+        .timeline-item {
+            margin-bottom: 1.5rem;
+            padding-left: 2rem;
+            position: relative;
+        }
+
+        .timeline-item:before {
+            content: "";
+            position: absolute;
+            left: -12px;
+            top: 5px;
+            width: 10px;
+            height: 10px;
+            background: #1a1a1a;
+            border-radius: 50%;
+        }
+
+        .timeline-item h4 {
+            font-weight: 600;
+            margin-bottom: 0.5rem;
+            color: #1a1a1a;
+        }
+
+        .timeline-item p {
+            font-size: 0.9rem;
+            color: #666666;
+        }
+    </style>
+</head>
+<body>
+    <!-- HEADER & NAVIGATION -->
+    <header>
+        <div class="header-content">
+            <div class="logo"><a href="../index.html" style="cursor: pointer;">HIERA</a></div>
+            <nav>
+                <a href="../index.html" class="nav-link">Accueil</a>
+                <a href="about.html" class="nav-link">À propos</a>
+                <a href="services.html" class="nav-link active">Services</a>
+                <a href="blog.html" class="nav-link">Blog</a>
+                <a href="contact.html" class="nav-link">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- PAGE HEADER -->
+        <section class="page-header">
+            <div class="container">
+                <h1>Nos services</h1>
+                <p>Diagnostic et structuration de votre architecture numérique stratégique.</p>
+            </div>
+        </section>
+
+        <!-- CONTENT -->
+        <section class="content-section">
+            <div class="container">
+                <h2>Diagnostic d'Architecture de Visibilité</h2>
+                <p>Notre service phare : une analyse complète de votre hiérarchie numérique en 7 jours, avec recommandations structurées et actionnables.</p>
+
+                <div class="services-grid">
+                    <div class="service-card">
+                        <h3>Audit complet</h3>
+                        <p>Analyse approfondie de votre présence numérique sur tous les canaux stratégiques.</p>
+                        <ul class="service-features">
+                            <li>Présence Google & SEO</li>
+                            <li>Profils professionnels</li>
+                            <li>Présence média & news</li>
+                            <li>Analyse des backlinks</li>
+                            <li>Évaluation de crédibilité</li>
+                        </ul>
+                    </div>
+
+                    <div class="service-card">
+                        <h3>Cartographie des risques</h3>
+                        <p>Identification des fragilités et points de rupture potentiels dans votre écosystème numérique.</p>
+                        <ul class="service-features">
+                            <li>Détection des contrefaçons</li>
+                            <li>Analyse des mentions négatives</li>
+                            <li>Évaluation des risques</li>
+                            <li>Matrices de vulnérabilité</li>
+                        </ul>
+                    </div>
+
+                    <div class="service-card">
+                        <h3>Recommandations</h3>
+                        <p>Plan d'action précis et priorisé pour structurer votre hiérarchie numérique.</p>
+                        <ul class="service-features">
+                            <li>Stratégie multi-canaux</li>
+                            <li>Optimisations immédiates</li>
+                            <li>Plan 90 jours</li>
+                            <li>Indicateurs de suivi</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <h2>Processus de diagnostic</h2>
+                <div class="timeline">
+                    <div class="timeline-item">
+                        <h4>Jour 1-2 : Collecte</h4>
+                        <p>Nous rassemblons toutes les données nécessaires : historique, objectifs, contexte spécifique, phase de levée ou repositionnement.</p>
+                    </div>
+                    <div class="timeline-item">
+                        <h4>Jour 3-5 : Analyse</h4>
+                        <p>Analyse approfondie de votre présence numérique, hiérarchie de visibilité, audit de crédibilité, cartographie des fragilités.</p>
+                    </div>
+                    <div class="timeline-item">
+                        <h4>Jour 6-7 : Recommandations</h4>
+                        <p>Synthèse des résultats, priorités d'action et plan d'implémentation avec indicateurs de suivi.</p>
+                    </div>
+                </div>
+                
+                <img src="../assets/escalator-ascension.png" alt="Ascension progressive" class="section-image">
+                <p class="image-caption">Chaque étape vous rapproche de votre objectif stratégique.</p>
+
+                <h2>Pour qui</h2>
+                <p>Nos services s'adressent à :</p>
+                <ul>
+                    <li><strong>Fondateurs en phase de levée ou post levée</strong> — Structurez votre visibilité avant ou après les tours de financement.</li>
+                    <li><strong>Dirigeants exposés</strong> — Gérez votre réputation numérique et construisez votre autorité.</li>
+                    <li><strong>Profils à enjeux stratégiques</strong> — Optimisez votre présence pour un contexte critique.</li>
+                    <li><strong>Personnalités numériques à forte visibilité</strong> — Protégez et structurez votre présence online.</li>
+                </ul>
+
+                <h2>Format de livrable</h2>
+                <p>Nous livrons un rapport complet contenant :</p>
+                <ul>
+                    <li>Audit détaillé avec captures d'écran</li>
+                    <li>Scoring de hiérarchie numérique</li>
+                    <li>Analyse de crédibilité perçue</li>
+                    <li>Cartographie des fragilités</li>
+                    <li>Plan d'action priorisé (90 jours)</li>
+                    <li>Recommandations spécifiques par canal</li>
+                    <li>Indicateurs de suivi mensuel</li>
+                </ul>
+
+                <h2>Tarification</h2>
+                <p>Diagnostic d'Architecture de Visibilité — 7 jours : Nous contacter pour une offre personnalisée en fonction de votre contexte.</p>
+            </div>
+        </section>
+
+        <!-- CTA -->
+        <section class="cta-final">
+            <div class="container">
+                <h2>Prêt pour votre diagnostic ?</h2>
+                <p>Transformez votre visibilité numérique en avantage stratégique.</p>
+                <a href="contact.html" class="btn btn-white">Demander une offre</a>
+            </div>
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>&copy; 2024 HIERA. Architecture de la visibilité.</p>
+    </footer>
+</body>
+</html>

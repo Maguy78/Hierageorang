@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - HIERA</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <style>
+        .contact-section {
+            padding: 4rem 2rem;
+        }
+
+        .contact-content {
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        .contact-form {
+            margin-top: 2rem;
+        }
+
+        .form-group-contact {
+            margin-bottom: 1.5rem;
+        }
+
+        .form-group-contact label {
+            display: block;
+            font-weight: 600;
+            margin-bottom: 0.5rem;
+            color: #1a1a1a;
+        }
+
+        .form-group-contact input,
+        .form-group-contact textarea {
+            width: 100%;
+            padding: 0.75rem 1rem;
+            border: 1px solid #eeeeee;
+            background: #ffffff;
+            color: #1a1a1a;
+            font-family: 'Inter', sans-serif;
+            font-size: 0.95rem;
+            transition: all 0.3s ease;
+        }
+
+        .form-group-contact input:focus,
+        .form-group-contact textarea:focus {
+            outline: none;
+            border-color: #1a1a1a;
+            box-shadow: 0 0 0 3px rgba(26, 26, 26, 0.1);
+        }
+
+        .form-group-contact textarea {
+            resize: vertical;
+            min-height: 150px;
+        }
+
+        .submit-btn {
+            background: #1a1a1a;
+            color: #ffffff;
+            padding: 1rem 2.5rem;
+            border: 2px solid #1a1a1a;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            font-size: 0.95rem;
+            letter-spacing: 0.05em;
+            width: 100%;
+        }
+
+        .submit-btn:hover {
+            background: transparent;
+            color: #1a1a1a;
+        }
+
+        .form-success {
+            display: none;
+            background: #f0fdf4;
+            border: 1px solid #86efac;
+            color: #166534;
+            padding: 1rem;
+            border-radius: 4px;
+            margin-bottom: 1.5rem;
+            text-align: center;
+        }
+
+        .form-success.show {
+            display: block;
+        }
+
+        .contact-info {
+            margin-top: 4rem;
+            padding-top: 2rem;
+            border-top: 1px solid #eeeeee;
+            text-align: center;
+        }
+
+        .contact-info h3 {
+            font-family: 'DM Serif Display', serif;
+            font-size: 1.3rem;
+            font-weight: 400;
+            margin-bottom: 1rem;
+            color: #1a1a1a;
+        }
+
+        .contact-info p {
+            color: #666666;
+            margin-bottom: 0.5rem;
+        }
+    </style>
+</head>
+<body>
+    <!-- HEADER & NAVIGATION -->
+    <header>
+        <div class="header-content">
+            <div class="logo"><a href="../index.html" style="cursor: pointer;">HIERA</a></div>
+            <nav>
+                <a href="../index.html" class="nav-link">Accueil</a>
+                <a href="about.html" class="nav-link">À propos</a>
+                <a href="services.html" class="nav-link">Services</a>
+                <a href="blog.html" class="nav-link">Blog</a>
+                <a href="contact.html" class="nav-link active">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- PAGE HEADER -->
+        <section class="page-header">
+            <div class="container">
+                <h1>Nous contacter</h1>
+                <p>Initier votre diagnostic d'architecture de visibilité. Réponse en 24 heures.</p>
+            </div>
+        </section>
+
+        <!-- CONTACT FORM -->
+        <section class="contact-section">
+            <div class="container">
+                <div class="contact-content">
+                    <form id="contactForm" class="contact-form">
+                        <div class="form-success" id="successMessage">
+                            <strong>Merci !</strong> Nous avons reçu votre demande et vous recontacterons très rapidement.
+                        </div>
+
+                        <div class="form-group-contact">
+                            <label for="name">Nom</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+
+                        <div class="form-group-contact">
+                            <label for="company">Entreprise</label>
+                            <input type="text" id="company" name="company" required>
+                        </div>
+
+                        <div class="form-group-contact">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+
+                        <div class="form-group-contact">
+                            <label for="phone">Téléphone (optionnel)</label>
+                            <input type="tel" id="phone" name="phone">
+                        </div>
+
+                        <div class="form-group-contact">
+                            <label for="context">Contexte</label>
+                            <textarea id="context" name="context" placeholder="Levée de fonds, repositionnement, autre..." required></textarea>
+                        </div>
+
+                        <div class="form-group-contact">
+                            <label for="message">Message</label>
+                            <textarea id="message" name="message" placeholder="Dites-nous en plus sur votre situation et vos objectifs..."></textarea>
+                        </div>
+
+                        <button type="submit" class="submit-btn">Envoyer ma demande</button>
+                    </form>
+
+                    <div class="contact-info">
+                        <h3>Réponse garantie</h3>
+                        <p>Nous répondons à chaque demande en moins de 24 heures.</p>
+                        <p>Discrétion et confidentialité assurées.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA -->
+        <section class="cta-final">
+            <div class="container">
+                <h2>Prêt à transformer votre visibilité ?</h2>
+                <p>Structurez votre architecture numérique en 7 jours.</p>
+                <a href="#" class="btn btn-white">Retour à l'accueil</a>
+            </div>
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>&copy; 2024 HIERA. Architecture de la visibilité.</p>
+    </footer>
+
+    <script>
+        document.getElementById('contactForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            // Récupérer les valeurs du formulaire
+            const name = document.getElementById('name').value;
+            const company = document.getElementById('company').value;
+            const email = document.getElementById('email').value;
+            const phone = document.getElementById('phone').value;
+            const context = document.getElementById('context').value;
+            const message = document.getElementById('message').value;
+            
+            // Afficher le message de succès
+            document.getElementById('successMessage').classList.add('show');
+            
+            // Réinitialiser le formulaire
+            this.reset();
+            
+            // Masquer le message après 5 secondes
+            setTimeout(() => {
+                document.getElementById('successMessage').classList.remove('show');
+            }, 5000);
+            
+            // Ici, vous pourriez envoyer les données à un serveur
+            console.log('Demande de contact:', {
+                name, company, email, phone, context, message
+            });
+        });
+    </script>
+</body>
+</html>
